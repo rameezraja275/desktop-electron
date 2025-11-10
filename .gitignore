@@ -28,15 +28,19 @@ electron/dist/
 # Resources
 resources/ffmpeg/mac-arm64
 resources/ffmpeg/mac-x64
+resources/ffmpeg/win-x64
 
 */resources/ffmpeg/mac-arm64
 */resources/ffmpeg/mac-x64
+*/resources/ffmpeg/win-x64
 
 **/resources/ffmpeg/mac-arm64
 **/resources/ffmpeg/mac-x64
+**/resources/ffmpeg/win-x64
 
 electron/resources/ffmpeg/mac-arm64
 electron/resources/ffmpeg/mac-x64
+electron/resources/ffmpeg/win-x64
 
 # Next.js
 next/.next/
@@ -119,4 +123,3 @@ playwright/.cache/
 *.pem
 *.key
 .certificates/
-
