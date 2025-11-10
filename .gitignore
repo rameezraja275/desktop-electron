@@ -26,10 +26,17 @@ electron/dist/
 *.snap
 
 # Resources
-resources/
-*/resources/
-**/resources/
-electron/resources/
+resources/ffmpeg/mac-arm64
+resources/ffmpeg/mac-x64
+
+*/resources/ffmpeg/mac-arm64
+*/resources/ffmpeg/mac-x64
+
+**/resources/ffmpeg/mac-arm64
+**/resources/ffmpeg/mac-x64
+
+electron/resources/ffmpeg/mac-arm64
+electron/resources/ffmpeg/mac-x64
 
 # Next.js
 next/.next/

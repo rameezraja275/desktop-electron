@@ -2,7 +2,7 @@
   "name": "Bizvis",
   "version": "2.0.0",
   "main": "main.js",
-  "description": "",
+  "description": "BizVis Streamer Application",
   "author": "rameez",
   "scripts": {
     "electron-dev": "npx electron .",
@@ -23,6 +23,7 @@
   },
   "build": {
     "appId": "com.bizvis.app",
+    "publish": null,
     "mac": {
       "target": "dmg"
     },
