@@ -1,0 +1,38 @@
+{
+  "name": "camera-mux-next-electron",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev:next": "cd next && yarn && yarn run dev",
+    "dev:electron": "cd electron && yarn && npx electron .",
+    "dev": "concurrently \"yarn:dev:next\" \"yarn:dev:electron\"",
+    
+    "build:next": "cd next && yarn && yarn run build",
+    "build:electron": "yarn && yarn run build:next && cd electron && yarn && npx electron-builder --win --mac --x64 --arm64",
+    "build:mac": "yarn && yarn run build:next && cd electron && yarn && npx electron-builder --mac --x64 --arm64",
+    "build:win": "yarn && yarn run build:next && cd electron && yarn && npx electron-builder --win"
+  },
+  "dependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "build": {
+  "appId": "com.bizvis.streamer",
+  "productName": "BizVis Streamer",
+  "directories": {
+    "output": "dist"
+  },
+  "mac": {
+    "category": "public.app-category.video",
+    "target": [
+      "dmg",
+      "zip"
+    ]
+  },
+  "win": {
+    "target": [
+      "nsis",
+      "zip"
+    ]
+  }
+}
+}

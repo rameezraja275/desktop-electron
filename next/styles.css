@@ -1,0 +1,4 @@
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; margin:0; padding:16px; background:#f4f6fb; color:#111 }
+input { padding:8px; border-radius:6px; border:1px solid #ddd }
+button { padding:8px 12px; border-radius:6px; cursor:pointer }
+h2 { margin:8px 0 }

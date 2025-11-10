@@ -1,0 +1,49 @@
+{
+  "name": "Bizvis",
+  "version": "2.0.0",
+  "main": "main.js",
+  "description": "",
+  "author": "rameez",
+  "scripts": {
+    "electron-dev": "npx electron .",
+    "build": "npx electron-builder --mac"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.0",
+    "electron-store": "^8.1.0",
+    "ffmpeg-static": "^5.2.0",
+    "fluent-ffmpeg": "^2.1.2",
+    "node-onvif": "^0.1.7",
+    "onvif": "^0.6.5",
+    "ws-discovery": "^0.0.2"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "com.bizvis.app",
+    "mac": {
+      "target": "dmg"
+    },
+    "files": [
+      "main.js",
+      "preload.js",
+      "camera.js",
+      "streamer.js",
+      "store.js",
+      "resources/**",
+      "../next/out/**"
+    ],
+    "extraResources": [
+      {
+        "from": "resources/ffmpeg",
+        "to": "resources/ffmpeg"
+      },
+      {
+        "from": "../next/out",
+        "to": "next/out"
+      }
+    ]
+  }
+}
